@@ -1,0 +1,9 @@
+# Place your trained model file here:
+# indian_food_classifier.h5
+#
+# This file is tracked in git (.gitkeep) so the models/ folder exists,
+# but .h5 files are excluded via .gitignore (too large for git).
+#
+# Use Git LFS for model versioning:
+#   git lfs install
+#   git lfs track "*.h5"
