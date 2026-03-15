@@ -1,8 +1,8 @@
-# 🍛 RasoiAI — Indian Cuisine Classifier
+#  SpiceVision — Indian Cuisine Classifier
 
 > A full-stack deep learning web app that classifies **80 Indian cuisines** from meal photos using a custom CNN model.
 
-![RasoiAI Banner](https://img.shields.io/badge/Deep%20Learning-CNN-F4A024?style=for-the-badge&logo=tensorflow&logoColor=white)
+![SpiceVision Banner](https://img.shields.io/badge/Deep%20Learning-CNN-F4A024?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![React](https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![Django](https://img.shields.io/badge/Django-4.2-092E20?style=for-the-badge&logo=django&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -10,18 +10,18 @@
 
 ---
 
-## ✨ Features
+##  Features
 
-- 📸 **Drag & Drop Image Upload** — Upload any meal photo directly
-- 🧠 **CNN Inference** — TensorFlow model classifies across 80 Indian cuisines
-- 📊 **Top-5 Predictions** — Ranked results with confidence scores & progress bars
-- 🎨 **Modern Dark UI** — Editorial Indian-aesthetic design with saffron/chili palette
-- ⚡ **Demo Mode** — Works without the model file for UI exploration
-- 🔌 **REST API** — Django REST Framework backend with `/classify/`, `/health/`, `/categories/` endpoints
+-  **Drag & Drop Image Upload** — Upload any meal photo directly
+-  **CNN Inference** — TensorFlow model classifies across 80 Indian cuisines
+-  **Top-5 Predictions** — Ranked results with confidence scores & progress bars
+-  **Modern Dark UI** — Editorial Indian-aesthetic design with saffron/chili palette
+-  **Demo Mode** — Works without the model file for UI exploration
+-  **REST API** — Django REST Framework backend with `/classify/`, `/health/`, `/categories/` endpoints
 
 ---
 
-## 🏗 Project Structure
+## Project Structure
 
 ```
 indian-food-classifier/
@@ -42,7 +42,7 @@ indian-food-classifier/
     ├── classifier/
     │   ├── views.py             # ClassifyView, HealthCheckView, CategoriesView
     │   └── urls.py              # /api/classify/, /api/health/, /api/categories/
-    ├── models/                  # 👈 Place your .h5 model here
+    ├── models/                  # Place your .h5 model here
     │   └── indian_food_classifier.h5
     ├── manage.py
     └── requirements.txt
@@ -50,7 +50,7 @@ indian-food-classifier/
 
 ---
 
-## 🧠 Model Architecture
+##  Model Architecture
 
 Custom CNN trained with TensorFlow/Keras on the Indian Food Images dataset:
 
@@ -81,7 +81,7 @@ Dense(80, Softmax) → 80 Class Predictions
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -161,7 +161,7 @@ cd frontend && npm run dev
 
 ---
 
-## 🔌 API Reference
+##  API Reference
 
 ### `POST /api/classify/`
 
@@ -259,7 +259,7 @@ List all 80 supported cuisine classes.
 
 ---
 
-## 🧰 Tech Stack
+##  Tech Stack
 
 | Layer       | Technology                        |
 |-------------|-----------------------------------|
@@ -272,7 +272,7 @@ List all 80 supported cuisine classes.
 
 ---
 
-## 🌐 Deployment (Optional)
+##  Deployment
 
 ### Frontend — Vercel / Netlify
 
@@ -293,7 +293,7 @@ Update `ALLOWED_HOSTS` and `CORS_ALLOWED_ORIGINS` in `settings.py` with your pro
 
 ---
 
-## 👨‍💻 Author
+##  Author
 
 Built with ❤️ as a Computer Vision portfolio project.
 
@@ -307,6 +307,6 @@ Built with ❤️ as a Computer Vision portfolio project.
 
 ---
 
-## 📄 License
+##  License
 
 MIT License — feel free to use, fork, and build upon this project.
